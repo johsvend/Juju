@@ -1,8 +1,8 @@
 # Juju – fellesdata
 
 - Spillere: **5**
-- Mobs med data: **546**
-- Kills totalt: **4911**
+- Mobs med data: **556**
+- Kills totalt: **5003**
 
 ## Mest data
 

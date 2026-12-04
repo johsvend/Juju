@@ -2,7 +2,7 @@
 
 - Spillere: **6**
 - Mobs med data: **854**
-- Kills totalt: **7434**
+- Kills totalt: **7471**
 
 ## Mest data
 
